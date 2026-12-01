@@ -145,6 +145,8 @@ I'm curating a list of all wordle like games. Feel free to play and contribute!!
 
 [Subwaydle](https://www.subwaydle.com/) - Wordle with Subway trip.
 
+[Sumbreak](https://www.playsumbreak.com/) - Daily number-merging logic puzzle where you combine matching adjacent numbers until a single tile remains.
+
 [Survivle](https://lazyguyy.github.io/survivle/) - Wordle on hard mode. All information gather must be used.
 
 [Sweardle](https://sweardle.com/) - Wordle with bad words.
@@ -162,6 +164,8 @@ I'm curating a list of all wordle like games. Feel free to play and contribute!!
 [Waffle](https://wafflegame.net/) - Wordle but you have to create words horizontally and vertically.
 
 [Weaver](https://wordwormdormdork.com/) - Join connection between two words.
+
+[Wend](https://www.playwendgame.com/) - Daily word-tracing puzzle where you connect adjacent letters to uncover all hidden words using every tile once.
 
 [Weredle](https://weredle.netlify.app/) - Wordle but system might lie to you.
 
